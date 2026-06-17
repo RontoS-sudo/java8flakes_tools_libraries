@@ -7,7 +7,7 @@
 
   outputs = { self, nixpkgs }:
     let
-      system = "x86_64-linux"; # Pastikan ini sesuai dengan arsitektur Anda
+      system = "x86_64-linux"; 
       pkgs = nixpkgs.legacyPackages.${system};
 
       buildInputs = with pkgs; [
@@ -25,8 +25,7 @@
 
         shellHook = ''
           echo "=========================================="
-          echo "  JAVANYA BISA COY🤑🤑🤑🤑 "
-          echo "       PBO GIH KARANG      "
+          echo "  JAVA SUDAH BISA DIGUNAKAN  "
           echo "=========================================="
         '';
       };
