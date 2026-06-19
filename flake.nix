@@ -1,5 +1,5 @@
 {
-  description = "A reproducible development environment for a Python project";
+  description = "A reproducible development environment for a Java project";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-24.05";
