@@ -1,4 +1,4 @@
-# Reproducible Java & Python Development Environment (Nix Flakes)
+# Reproducible Java Development Environment (Nix Flakes)
 
 Proyek ini menyediakan lingkungan pengembangan yang sepenuhnya reproduksibel menggunakan **Nix Flakes**. Semua tools, compiler, dan dependensi diisolasi sehingga tim dapat bekerja dengan versi yang konsisten—khususnya untuk ekosistem **Java 8 (OpenJDK 8)**, **Maven**, dan **Python (Poetry)**.
 
@@ -112,18 +112,6 @@ Periksa `flake.nix` untuk melihat output apa yang tersedia (`devShell`, `package
 
 ---
 
-## Kontribusi
 
-Silakan buka issue atau buat pull request jika Anda ingin menambahkan tool, memperbarui versi, atau memperbaiki dokumentasi. Sertakan keterangan perubahan dan alasan supaya mudah ditinjau.
-
----
-
-## Lisensi
-
-Tentukan lisensi proyek di file `LICENSE` (jika belum ada, tambahkan satu). Jika Anda ingin menggunakan lisensi umum, misalnya MIT, tambahkan file `LICENSE` dengan isi lisensi.
-
----
-
-## Kontak
 
 Jika ada pertanyaan, buka issue di repository atau hubungi pemilik repository.
